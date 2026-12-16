@@ -3,9 +3,9 @@ require "pathname"
 class Tessl < Formula
   desc "CLI and MCP to provide coding agents the context they are missing"
   homepage "https://tessl.io"
-  version "0.129.0"
-  url "https://install.tessl.io/installers/0.129.0.tgz"
-  sha256 "57a3358431dbf48db485f0860015c0a993cba049a79914db08c68867c16dce27"
+  version "0.130.0"
+  url "https://install.tessl.io/installers/0.130.0.tgz"
+  sha256 "804e8c6b63918e09f7526d5170d598fc7f2c3ec917ef091d986ff1b78b4feab3"
   license ""
 
   depends_on "node"
